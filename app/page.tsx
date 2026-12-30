@@ -51,13 +51,12 @@ I'm a Full Stack Developer passionate about creating responsive, user-friendly w
          
         </div>
 
-        <div className="hero-visual gsap-photo" aria-label="Profile photo placeholder">
+        <div className="hero-visual gsap-photo" aria-label="Profile photo">
           <span className="visual-orbit visual-orbit-one" aria-hidden="true" />
           <span className="visual-orbit visual-orbit-two" aria-hidden="true" />
           <div className="photo-frame">
             <div className="photo-placeholder">
-              <span className="photo-monogram">NF</span>
-              <span className="photo-note">PROFILE PHOTO</span>
+              <Image className="profile-photo-image" src="/images/Myphoto.jpeg" alt="Nada Fathima" fill priority sizes="(max-width: 640px) 76vw, (max-width: 900px) 300px, 365px" />
             </div>
           </div>
         </div>
@@ -158,20 +157,18 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
             <p className="eyebrow">SELECTED WORK</p>
             <h2 id="projects-title">A few things<br /><span>I&apos;ve worked on.</span></h2>
           </div>
-          <p className="projects-intro gsap-reveal">A selection of web projects built around useful ideas, thoughtful interfaces, and the details that make a product feel clear.</p>
         </div>
 
         <div className="project-grid">
-          <a className="project-card" href="https://example.com/ac-product-management" target="_blank" rel="noopener noreferrer" aria-label="Open AC Product Management project in a new tab">
+          <a className="project-card" href="https://www.acmartuae.com/" target="_blank" rel="noopener noreferrer" aria-label="Open AC Product Management project in a new tab">
             <div className="project-art product-art">
               <Image className="project-preview-image" src="/images/Acmart.png" alt="AC Product Management dashboard preview" width={960} height={540} />
               <span className="project-art-cta">View project <ArrowUpRight /></span>
             </div>
             <div className="project-info">
-              <div className="project-number">01 <span>—</span> WEB APPLICATION</div>
-              <h3>AC Product Management</h3>
-              <p>A product management web application designed to make product information easier to organize and work with.</p>
-              <div className="project-tags"><span>React</span><span>Product UI</span><span>Web app</span></div>
+              <div className="project-number">01 <span>—</span> E-COMMERCE APPLICATION</div>
+              <h3>AcMart UAE</h3>
+              <p>An e-commerce experience for AcMart UAE, with a clean storefront focused on browsing and discovering products.</p>
             </div>
           </a>
 
@@ -209,19 +206,16 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
           <p className="eyebrow">HAVE A PROJECT IN MIND?</p>
           <h2 id="contact-title">Let&apos;s make something<br /><span>people love to use.</span></h2>
           <p className="contact-copy">I'm open to exciting opportunities in Frontend and Full Stack Development, as well as meaningful collaborations. Let's connect and build something great together.</p>
-          <a className="primary-button contact-button" href="mailto:hello@example.com" aria-label="Start an email to Nada">Start a conversation <ArrowUpRight /></a>
+          <a className="primary-button contact-button" href="mailto:nadhafathima969@gmail.com" aria-label="Start an email to Nada">Start a conversation <ArrowUpRight /></a>
           <div className="contact-social-links" aria-label="Contact links">
-            <a className="contact-social-link" href="https://www.linkedin.com/in/your-name" target="_blank" rel="noopener noreferrer" aria-label="Visit LinkedIn profile (replace sample link)" title="LinkedIn">
+            <a className="contact-social-link" href="https://www.linkedin.com/in/nada-fathima-m" target="_blank" rel="noopener noreferrer" aria-label="Visit Nada Fathima on LinkedIn" title="LinkedIn">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M5.2 3.5a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM3.4 9.5H7v11H3.4v-11Zm5.8 0h3.4V11h.1a3.7 3.7 0 0 1 3.3-1.8c3.5 0 4.1 2.3 4.1 5.2v6.1h-3.6v-5.4c0-1.3 0-3-1.8-3s-2 1.4-2 2.9v5.5H9.2v-11Z" /></svg>
-             
             </a>
-            <a className="contact-social-link" href="mailto:nadhafathima969@gmail.com" aria-label="Email hello@example.com (replace sample address)" title="Email">
+            <a className="contact-social-link" href="mailto:nadhafathima969@gmail.com" aria-label="Email nadhafathima969@gmail.com" title="Email">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.7" /><path d="m4 7 8 6 8-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
-              
             </a>
-            <a className="contact-social-link" href="tel:+91 7736667542" aria-label="Call +1 555 010 2026 (replace sample number)" title="Call">
+            <a className="contact-social-link" href="tel:+917736667542" aria-label="Call +91 77366 67542" title="Call">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M7.1 3.5h2.7l1.3 4.1-1.8 1.8a14.6 14.6 0 0 0 5.3 5.3l1.8-1.8 4.1 1.3v2.7c0 1-.8 1.8-1.8 1.8A15.2 15.2 0 0 1 5.3 5.3c0-1 .8-1.8 1.8-1.8Z" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
-           
             </a>
           </div>
         </div>

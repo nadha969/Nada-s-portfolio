@@ -375,6 +375,7 @@ h1 span { color: var(--accent); }
 .visual-glow, .placeholder-orbit { display: none; }
 .photo-frame { width: min(75%, 345px); height: 410px; border-radius: 8px; background: #10141b; box-shadow: none; }
 .photo-placeholder { border-radius: 4px; background: #11161e; }
+.profile-photo-image { object-fit: cover; object-position: center 38%; }
 .photo-placeholder::before { background: linear-gradient(155deg, rgba(148, 31, 66, .09), transparent 55%); }
 .photo-monogram { color: rgba(223, 190, 197, .7); font-size: 82px; text-shadow: none; }
 .photo-note { bottom: 27px; color: #707b8a; }
