@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#151d2a"/>
+      <stop offset="1" stop-color="#0c1119"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="194" y1="78" x2="846" y2="482" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b2533"/>
+      <stop offset="1" stop-color="#131a24"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b15b72"/>
+      <stop offset="1" stop-color="#76233e"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="795" cy="95" r="185" fill="#3267ad" fill-opacity=".09"/>
+  <rect x="80" y="54" width="800" height="432" rx="12" fill="url(#panel)" stroke="#ffffff" stroke-opacity=".12"/>
+  <path d="M92 54h776a12 12 0 0 1 12 12v34H80V66a12 12 0 0 1 12-12Z" fill="#202b39"/>
+  <circle cx="104" cy="82" r="5" fill="#687789"/>
+  <circle cx="122" cy="82" r="5" fill="#687789"/>
+  <circle cx="140" cy="82" r="5" fill="#687789"/>
+  <rect x="360" y="73" width="240" height="18" rx="9" fill="#151d28"/>
+  <text x="480" y="85" text-anchor="middle" fill="#8793a3" font-family="Arial,sans-serif" font-size="9">app.acproducts.com/dashboard</text>
+  <path d="M80 100h174v386H92a12 12 0 0 1-12-12V100Z" fill="#111821"/>
+  <path d="M254 100v386" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="101" y="121" width="29" height="29" rx="8" fill="url(#accent)"/>
+  <text x="115.5" y="141" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">AC</text>
+  <text x="141" y="132" fill="#edf1f7" font-family="Arial,sans-serif" font-size="11" font-weight="700">AC Products</text>
+  <text x="141" y="145" fill="#7f8b9b" font-family="Arial,sans-serif" font-size="7">MANAGEMENT</text>
+  <rect x="99" y="177" width="135" height="30" rx="5" fill="#9b3854" fill-opacity=".18"/>
+  <rect x="110" y="188" width="8" height="8" rx="2" fill="#c3788c"/>
+  <text x="127" y="195" fill="#e4c4cc" font-family="Arial,sans-serif" font-size="9">Dashboard</text>
+  <rect x="110" y="226" width="9" height="9" rx="2" fill="#596779"/>
+  <text x="127" y="234" fill="#8793a3" font-family="Arial,sans-serif" font-size="9">Products</text>
+  <rect x="110" y="265" width="9" height="9" rx="2" fill="#596779"/>
+  <text x="127" y="273" fill="#8793a3" font-family="Arial,sans-serif" font-size="9">Categories</text>
+  <rect x="110" y="304" width="9" height="9" rx="2" fill="#596779"/>
+  <text x="127" y="312" fill="#8793a3" font-family="Arial,sans-serif" font-size="9">Inventory</text>
+  <rect x="110" y="343" width="9" height="9" rx="2" fill="#596779"/>
+  <text x="127" y="351" fill="#8793a3" font-family="Arial,sans-serif" font-size="9">Reports</text>
+  <text x="282" y="145" fill="#f0f3f8" font-family="Arial,sans-serif" font-size="20" font-weight="600">Product overview</text>
+  <text x="282" y="164" fill="#8793a3" font-family="Arial,sans-serif" font-size="9">Manage your catalog and keep track of performance.</text>
+  <rect x="738" y="121" width="116" height="30" rx="5" fill="url(#accent)"/>
+  <text x="796" y="140" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="9" font-weight="600">+ Add product</text>
+  <g fill="#1b2532" stroke="#ffffff" stroke-opacity=".08">
+    <rect x="282" y="188" width="174" height="80" rx="7"/>
+    <rect x="470" y="188" width="174" height="80" rx="7"/>
+    <rect x="658" y="188" width="196" height="80" rx="7"/>
+  </g>
+  <text x="298" y="211" fill="#8793a3" font-family="Arial,sans-serif" font-size="8">TOTAL PRODUCTS</text>
+  <text x="298" y="243" fill="#eef2f7" font-family="Arial,sans-serif" font-size="23" font-weight="600">1,284</text>
+  <rect x="395" y="232" width="43" height="18" rx="9" fill="#58bb91" fill-opacity=".12"/>
+  <text x="416.5" y="244" text-anchor="middle" fill="#78d1a9" font-family="Arial,sans-serif" font-size="7">+12.8%</text>
+  <text x="486" y="211" fill="#8793a3" font-family="Arial,sans-serif" font-size="8">IN STOCK</text>
+  <text x="486" y="243" fill="#eef2f7" font-family="Arial,sans-serif" font-size="23" font-weight="600">1,096</text>
+  <text x="674" y="211" fill="#8793a3" font-family="Arial,sans-serif" font-size="8">LOW STOCK</text>
+  <text x="674" y="243" fill="#eef2f7" font-family="Arial,sans-serif" font-size="23" font-weight="600">24</text>
+  <rect x="282" y="286" width="572" height="178" rx="7" fill="#17202b" stroke="#ffffff" stroke-opacity=".08"/>
+  <text x="300" y="311" fill="#e8edf4" font-family="Arial,sans-serif" font-size="10" font-weight="600">Recent products</text>
+  <text x="300" y="335" fill="#718092" font-family="Arial,sans-serif" font-size="7">PRODUCT</text>
+  <text x="593" y="335" fill="#718092" font-family="Arial,sans-serif" font-size="7">CATEGORY</text>
+  <text x="714" y="335" fill="#718092" font-family="Arial,sans-serif" font-size="7">STATUS</text>
+  <text x="803" y="335" fill="#718092" font-family="Arial,sans-serif" font-size="7">PRICE</text>
+  <path d="M300 345h536M300 382h536M300 419h536" stroke="#ffffff" stroke-opacity=".07"/>
+  <g fill="#dbe2eb" font-family="Arial,sans-serif" font-size="8">
+    <text x="300" y="368">Everyday backpack</text><text x="593" y="368" fill="#929eac">Accessories</text><text x="803" y="368">$48.00</text>
+    <text x="300" y="405">Studio headphones</text><text x="593" y="405" fill="#929eac">Electronics</text><text x="803" y="405">$129.00</text>
+    <text x="300" y="442">Minimal desk lamp</text><text x="593" y="442" fill="#929eac">Home</text><text x="803" y="442">$76.00</text>
+  </g>
+  <rect x="714" y="355" width="54" height="18" rx="9" fill="#58bb91" fill-opacity=".12"/>
+  <rect x="714" y="392" width="54" height="18" rx="9" fill="#58bb91" fill-opacity=".12"/>
+  <rect x="714" y="429" width="54" height="18" rx="9" fill="#e5ae5e" fill-opacity=".13"/>
+  <g font-family="Arial,sans-serif" font-size="7" text-anchor="middle">
+    <text x="741" y="367" fill="#78d1a9">Active</text><text x="741" y="404" fill="#78d1a9">Active</text><text x="741" y="441" fill="#e8bd76">Review</text>
+  </g>
+</svg>

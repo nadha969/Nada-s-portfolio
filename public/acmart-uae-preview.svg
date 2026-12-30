@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="55" x2="880" y2="490" gradientUnits="userSpaceOnUse"><stop stop-color="#e7eeec"/><stop offset="1" stop-color="#cbd8d5"/></linearGradient>
+    <linearGradient id="hero" x1="190" y1="155" x2="780" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#e9e8df"/><stop offset="1" stop-color="#c5d3d0"/></linearGradient>
+    <linearGradient id="bag" x1="610" y1="205" x2="745" y2="350" gradientUnits="userSpaceOnUse"><stop stop-color="#dfc8a7"/><stop offset="1" stop-color="#a98a67"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="#101916"/>
+  <rect x="80" y="54" width="800" height="432" rx="12" fill="url(#bg)"/>
+  <path d="M92 54h776a12 12 0 0 1 12 12v48H80V66a12 12 0 0 1 12-12Z" fill="#fff"/>
+  <text x="112" y="91" fill="#263631" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="-1">Ac<tspan fill="#668e83">Mart</tspan></text>
+  <text x="352" y="86" fill="#5b6864" font-family="Arial,sans-serif" font-size="8">HOME</text><text x="410" y="86" fill="#5b6864" font-family="Arial,sans-serif" font-size="8">COLLECTIONS</text><text x="500" y="86" fill="#5b6864" font-family="Arial,sans-serif" font-size="8">ABOUT</text>
+  <rect x="701" y="72" width="104" height="25" rx="12" fill="#f0f3f0"/><circle cx="718" cy="84" r="5" stroke="#75837e"/><path d="m722 88 4 4" stroke="#75837e" stroke-width="1.5"/><text x="738" y="87" fill="#8b9692" font-family="Arial,sans-serif" font-size="7">Search</text>
+  <circle cx="833" cy="84" r="13" fill="#eef2ef"/><path d="M829 80h8l-1 9h-6l-1-9Zm2 0v-2a2 2 0 0 1 4 0v2" stroke="#52645c" stroke-width="1"/>
+  <rect x="80" y="114" width="800" height="315" fill="url(#hero)"/>
+  <circle cx="707" cy="274" r="153" fill="#d6ddd4"/>
+  <circle cx="707" cy="274" r="118" fill="#c4d0c8" fill-opacity=".62"/>
+  <path d="M607 247c0-9 7-16 16-16h101c9 0 16 7 16 16v102H607V247Z" fill="url(#bag)"/>
+  <path d="M637 236v-17c0-23 16-40 37-40s37 17 37 40v17" stroke="#8f7353" stroke-width="8"/>
+  <path d="M607 272h133" stroke="#fff" stroke-opacity=".25"/>
+  <text x="132" y="198" fill="#72857d" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="2">CURATED FOR EVERYDAY</text>
+  <text x="130" y="244" fill="#293a34" font-family="Arial,sans-serif" font-size="34" font-weight="600" letter-spacing="-1.5">Find your</text>
+  <text x="130" y="282" fill="#293a34" font-family="Arial,sans-serif" font-size="34" font-weight="600" letter-spacing="-1.5">everyday <tspan fill="#698e82">essential.</tspan></text>
+  <text x="132" y="310" fill="#6f7d77" font-family="Arial,sans-serif" font-size="9">Thoughtful pieces for a life well lived.</text>
+  <rect x="132" y="334" width="105" height="31" rx="3" fill="#526f63"/><text x="184.5" y="354" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="8" font-weight="600">SHOP COLLECTION</text>
+  <rect x="80" y="429" width="800" height="57" fill="#fff"/>
+  <text x="112" y="453" fill="#293a34" font-family="Arial,sans-serif" font-size="9" font-weight="600">Shop by category</text>
+  <g font-family="Arial,sans-serif" font-size="7" fill="#78857f"><text x="112" y="470">Home &amp; living</text><text x="260" y="470">Accessories</text><text x="400" y="470">Personal care</text><text x="540" y="470">New arrivals</text></g>
+  <g fill="#dfe7e3"><circle cx="222" cy="461" r="14"/><circle cx="367" cy="461" r="14"/><circle cx="507" cy="461" r="14"/><circle cx="644" cy="461" r="14"/></g>
+  <g fill="#789488"><path d="M218 465v-8l4-3 4 3v8h-8Z"/><path d="M363 457h8v8h-8z"/><path d="M503 456h8v9h-8z"/><path d="M640 457h8v8h-8z"/></g>
+</svg>
