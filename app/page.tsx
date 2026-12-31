@@ -66,7 +66,6 @@ I'm a Full Stack Developer passionate about creating responsive, user-friendly w
 
       <div className="hero-bottom">
         <span className="scroll-cue"><span className="scroll-line" /> SCROLL TO EXPLORE</span>
-        <span className="hero-count">01 <span>/</span> 04</span>
       </div>
 
       <section id="about" className="about-section" aria-labelledby="about-title">
@@ -84,7 +83,7 @@ scalable, and user-friendly web applications. I work with modern frontend and ba
 bringing ideas to life through clean code, thoughtful design, and efficient functionality. I continuously expand my skills through hands-on projects and enjoy every stage of development,
  from designing interfaces to building backend systems            </p>
             <div className="about-facts">
-              <div className="fact-card"><span className="fact-number" data-count="3">03</span><span className="fact-label">MONTHS OF REACT<br />INTERNSHIP EXPERIENCE</span></div>
+              <div className="fact-card"><span className="fact-number" data-count="4">04</span><span className="fact-label">MONTHS OF REACT<br />INTERNSHIP EXPERIENCE</span></div>
               <div className="fact-card"><span className="fact-number" data-count="13">13</span><span className="fact-label">TOOLS &amp; TECHNOLOGIES<br />IN MY TOOLKIT</span></div>
             </div>
           </div>
@@ -120,7 +119,7 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
               <div className="detail-content">
                 <p className="detail-kicker">EXPERIENCE</p>
                 <h3>React Developer Intern</h3>
-                <p className="detail-subtitle">3-month internship</p>
+                <p className="detail-subtitle">4-month internship</p>
                 <p className="experience-note">Hands-on experience building and refining web interfaces with React.</p>
               </div>
             </article>
@@ -171,36 +170,36 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
               <div className="project-number">01 <span>—</span> E-COMMERCE APPLICATION</div>
               <h3>AcMart UAE</h3>
               <p>An e-commerce experience for AcMart UAE, with a clean storefront focused on browsing and discovering products.</p>
-                            <div className="project-tags"><span>React</span><span>E-commerce</span><span>Responsive UI</span></div>
+                            <div className="project-tags"><span>Next</span><span>E-commerce</span><span>Responsive UI</span></div>
 
             </div>
           </a>
 
-          <a className="project-card" href="https://example.com/acmart-uae" target="_blank" rel="noopener noreferrer" aria-label="Open AcMart UAE project in a new tab">
+          <a className="project-card" href="https://resaturent-frontend.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open AcMart UAE project in a new tab">
             <div className="project-art market-art">
-              <Image className="project-preview-image" src="/acmart-uae-preview.svg" alt="AcMart UAE storefront preview" width={960} height={540} />
+              <Image className="project-preview-image" src="/images/restaurent.png" alt="AcMart UAE storefront preview" width={960} height={540} />
               <span className="project-art-cta">View project <ArrowUpRight /></span>
             </div>
             <div className="project-info">
-              <div className="project-number">02 <span>—</span> E-COMMERCE</div>
-              <h3>AcMart UAE</h3>
-              <p>An e-commerce experience for AcMart UAE, with a clean storefront focused on browsing and discovering products.</p>
-              <div className="project-tags"><span>React</span><span>E-commerce</span><span>Responsive UI</span></div>
+              <div className="project-number">02 <span>—</span> WEB APPLICATION</div>
+              <h3>The Food Lounge</h3>
+              <p>Food Ordering Web Application: Developed a full-stack food ordering platform featuring interactive menu browsing, cart functionality, and seamless order management.</p>
+              <div className="project-tags"><span>React</span><span>Web</span><span>Responsive UI</span></div>
             </div>
           </a>
 
-          {/* <a className="project-card" href="https://example.com/trippens-holidays" target="_blank" rel="noopener noreferrer" aria-label="Open TRIPPENS Holidays project in a new tab">
+          <a className="project-card" href="https://example.com/trippens-holidays" target="_blank" rel="noopener noreferrer" aria-label="Open TRIPPENS Holidays project in a new tab">
             <div className="project-art travel-art">
               <Image className="project-preview-image" src="/trippens-holidays-preview.svg" alt="TRIPPENS Holidays travel website preview" width={960} height={540} />
               <span className="project-art-cta">View project <ArrowUpRight /></span>
             </div>
             <div className="project-info">
               <div className="project-number">03 <span>—</span> TRAVEL</div>
-              <h3>TRIPPENS Holidays</h3>
+              <h3>Project fair</h3>
               <p>A holiday and travel website concept that puts destinations and trip inspiration at the center of the experience.</p>
-              <div className="project-tags"><span>React</span><span>Travel</span><span>Web design</span></div>
+              <div className="project-tags"><span>React</span><span>Project</span><span>Responsive</span></div>
             </div>
-          </a> */}
+          </a>
         </div>
       </section>
 

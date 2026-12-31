@@ -2,6 +2,7 @@
 
 :root {
   color-scheme: dark;
+  --site-header-height: 78px;
   --background: #080a0e;
   --foreground: #f4f6fb;
   --muted: #9299a8;
@@ -28,17 +29,23 @@ body {
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
 a { color: inherit; text-decoration: none; }
+main#home { padding-top: var(--site-header-height); }
 
 .site-header {
-  position: relative;
-  z-index: 2;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
   display: flex;
   height: 90px;
   align-items: center;
   justify-content: space-between;
-  max-width: 1320px;
+  width: 100%;
   margin: 0 auto;
-  padding: 0 54px;
+  padding: 0 max(54px, calc((100vw - 1212px) / 2));
+  background: rgba(8, 10, 14, .82);
+  backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--line);
   animation: rise-in .7s ease both;
 }
@@ -300,6 +307,7 @@ h1 span { color: var(--accent); }
   .site-footer { margin: 0 30px; }
 }
 @media (max-width: 640px) {
+  :root { --site-header-height: 68px; }
   .site-header { height: 72px; padding: 0 21px; }
   .brand-name { font-size: 9px; }
   .brand { gap: 9px; }
@@ -528,6 +536,17 @@ h1 .hero-title-accent { color: var(--accent); }
   .project-preview-image, .project-art-cta { transition: none; }
 }
 .ambient-background { position: absolute; z-index: -1; inset: 0; overflow: hidden; pointer-events: none; }
+.ambient-background::before {
+  position: absolute;
+  inset: -35%;
+  background-image: linear-gradient(rgba(173, 187, 211, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(173, 187, 211, .045) 1px, transparent 1px);
+  background-size: 76px 76px;
+  content: "";
+  opacity: .5;
+  mask-image: radial-gradient(ellipse at center, #000 8%, transparent 72%);
+  animation: ambient-grid-drift 38s linear infinite;
+  will-change: transform;
+}
 .ambient-blob { position: absolute; display: block; width: min(65vw, 680px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(148, 31, 66, .2) 0%, rgba(104, 20, 47, .11) 34%, rgba(8, 10, 14, 0) 70%); filter: blur(18px); opacity: .68; will-change: transform, opacity; }
 .ambient-blob-one { top: 0; left: -24%; }
 .ambient-blob-two { top: 31%; right: -28%; width: min(62vw, 620px); background: radial-gradient(circle, rgba(132, 34, 62, .17) 0%, rgba(91, 21, 43, .09) 38%, rgba(8, 10, 14, 0) 72%); }
@@ -539,5 +558,10 @@ h1 .hero-title-accent { color: var(--accent); }
   .ambient-blob-three { top: 70%; left: -27%; width: 115vw; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .ambient-background::before { animation: none; will-change: auto; }
   .ambient-blob { will-change: auto; }
+}
+@keyframes ambient-grid-drift {
+  from { transform: translate3d(-2%, -1%, 0) rotate(0deg); }
+  to { transform: translate3d(2%, 1%, 0) rotate(3deg); }
 }
