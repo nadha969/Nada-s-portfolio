@@ -19,7 +19,8 @@ export default function Home() {
       <div className="scroll-progress" aria-hidden="true" />
       <header className="site-header">
         <a href="#home" className="brand gsap-hero-item" aria-label="Nada Fathima, home">
-          <span className="brand-name">NADA FATHIMA</span>
+          <span className="brand-name"> NADA FATHIMA</span>
+
         </a>
 
         <nav aria-label="Main navigation" className="desktop-nav gsap-hero-item">
@@ -57,7 +58,7 @@ I'm a Full Stack Developer passionate about creating responsive, user-friendly w
           <span className="visual-orbit visual-orbit-two" aria-hidden="true" />
           <div className="photo-frame">
             <div className="photo-placeholder">
-              <Image className="profile-photo-image" src="/images/Myphoto.jpeg" alt="Nada Fathima" fill priority sizes="(max-width: 640px) 76vw, (max-width: 900px) 300px, 365px" />
+              <Image className="profile-photo-image" src="/images/Nadha-photo.png" alt="Nada Fathima" fill priority sizes="(max-width: 640px) 76vw, (max-width: 900px) 300px, 365px" />
             </div>
           </div>
         </div>
@@ -226,8 +227,8 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
       </section>
 
       <footer className="site-footer">
-        <a href="#home" className="footer-brand"><span>NADA FATHIMA</span></a>
-        <span className="footer-year">© 2026 NADA FATHIMA</span>
+        <a href="#home" className="footer-brand"><span className="brand-mark">N</span><span>NADA FATHIMA</span></a>
+        <span className="footer-year">© 2027 NADA FATHIMA</span>
       </footer>
     </main>
   );
