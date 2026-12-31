@@ -259,7 +259,7 @@ h1 span { color: var(--accent); }
 .contact-content .eyebrow { margin-bottom: 16px; }
 .contact-content h2 { margin: 0; color: #f3f5f9; font-size: clamp(35px, 4.5vw, 53px); font-weight: 520; letter-spacing: -.065em; line-height: 1.12; }
 .contact-content h2 span { color: #7b8798; }
-.contact-copy { max-width: 415px; margin: 17px auto 23px; color: #9aa3b0; font-size: 11px; line-height: 1.8; }
+.contact-copy { max-width: 415px; margin: 16px auto 23px; color: #9aa3b0; font-size: 15px; line-height: 1.8; }
 .contact-button { min-height: 44px; }
 .contact-social-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; margin-top: 20px; }
 .contact-social-link { display: inline-flex; min-height: 38px; align-items: center; gap: 8px; padding: 0 11px; border: 1px solid rgba(255, 255, 255, .09); border-radius: 4px; background: rgba(255, 255, 255, .025); color: #aeb7c4; font-size: 9px; transition: transform .2s ease, border-color .2s ease, color .2s ease, background .2s ease; }

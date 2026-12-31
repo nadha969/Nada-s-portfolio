@@ -19,7 +19,6 @@ export default function Home() {
       <div className="scroll-progress" aria-hidden="true" />
       <header className="site-header">
         <a href="#home" className="brand gsap-hero-item" aria-label="Nada Fathima, home">
-          <span className="brand-mark">N<span>.</span></span>
           <span className="brand-name">NADA FATHIMA</span>
         </a>
 
@@ -46,7 +45,9 @@ export default function Home() {
 I'm a Full Stack Developer passionate about creating responsive, user-friendly web applications using modern technologies.          </p>
           <div className="hero-actions gsap-hero-item">
             <a className="primary-button" href="#projects">Explore my work <ArrowUpRight /></a>
-            <a className="text-button" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+            <a className="primary-button" href="/Nada-cv.pdf" download="Nada-Fathima-CV.pdf" aria-label="Download Nada Fathima's CV as a PDF">
+              Download CV <span aria-hidden="true">↓</span>
+            </a>
           </div>
          
         </div>
@@ -70,12 +71,12 @@ I'm a Full Stack Developer passionate about creating responsive, user-friendly w
       <section id="about" className="about-section" aria-labelledby="about-title">
         <div className="section-heading gsap-reveal">
           <p className="eyebrow">A LITTLE ABOUT ME</p>
-          <h2 id="about-title">Curious by nature.<br /><span>Developer by choice.</span></h2>
+          <h2 id="about-title">Where creativity <br /> meets technology.</h2>
         </div>
 
         <div className="about-grid">
           <div className="about-intro gsap-reveal">
-            <p className="about-lead">I enjoy turning thoughtful ideas into clear, useful experiences on the web.</p>
+            <p className="about-lead">I create digital experiences with a focus on thoughtful design, clean code, and seamless functionality.</p>
             <p className="about-copy">
 I'm Nada, a Full Stack Developer passionate about building responsive, 
 scalable, and user-friendly web applications. I work with modern frontend and backend technologies, 
@@ -137,7 +138,7 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
               { name: "Backend", number: "02", skills: ["Python", "Node.js", "Express.js", "MongoDB"] },
               { name: "Tools", number: "03", skills: ["Git", "GitHub"] },
             ].map((group) => (
-              <article className="skill-group gsap-reveal" key={group.name}>
+              <article className="skill-group" key={group.name}>
                 <div className="skill-group-title">
                   <span>{group.number}</span>
                   <h3>{group.name}</h3>
@@ -169,6 +170,8 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
               <div className="project-number">01 <span>—</span> E-COMMERCE APPLICATION</div>
               <h3>AcMart UAE</h3>
               <p>An e-commerce experience for AcMart UAE, with a clean storefront focused on browsing and discovering products.</p>
+                            <div className="project-tags"><span>React</span><span>E-commerce</span><span>Responsive UI</span></div>
+
             </div>
           </a>
 
@@ -185,7 +188,7 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
             </div>
           </a>
 
-          <a className="project-card" href="https://example.com/trippens-holidays" target="_blank" rel="noopener noreferrer" aria-label="Open TRIPPENS Holidays project in a new tab">
+          {/* <a className="project-card" href="https://example.com/trippens-holidays" target="_blank" rel="noopener noreferrer" aria-label="Open TRIPPENS Holidays project in a new tab">
             <div className="project-art travel-art">
               <Image className="project-preview-image" src="/trippens-holidays-preview.svg" alt="TRIPPENS Holidays travel website preview" width={960} height={540} />
               <span className="project-art-cta">View project <ArrowUpRight /></span>
@@ -196,7 +199,7 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
               <p>A holiday and travel website concept that puts destinations and trip inspiration at the center of the experience.</p>
               <div className="project-tags"><span>React</span><span>Travel</span><span>Web design</span></div>
             </div>
-          </a>
+          </a> */}
         </div>
       </section>
 
@@ -204,8 +207,8 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
         <div className="contact-orb" aria-hidden="true" />
         <div className="contact-content gsap-reveal">
           <p className="eyebrow">HAVE A PROJECT IN MIND?</p>
-          <h2 id="contact-title">Let&apos;s make something<br /><span>people love to use.</span></h2>
-          <p className="contact-copy">I'm open to exciting opportunities in Frontend and Full Stack Development, as well as meaningful collaborations. Let's connect and build something great together.</p>
+          <h2 id="contact-title">Looking for a dedicated developer?</h2>
+          <p className="contact-copy">I'm seeking opportunities to grow as a Frontend or Full Stack Developer, contribute to innovative projects, and collaborate with talented teams in a professional environment. I'm also open to freelance projects and exciting collaborations.</p>
           <a className="primary-button contact-button" href="mailto:nadhafathima969@gmail.com" aria-label="Start an email to Nada">Start a conversation <ArrowUpRight /></a>
           <div className="contact-social-links" aria-label="Contact links">
             <a className="contact-social-link" href="https://www.linkedin.com/in/nada-fathima-m" target="_blank" rel="noopener noreferrer" aria-label="Visit Nada Fathima on LinkedIn" title="LinkedIn">
@@ -223,8 +226,7 @@ bringing ideas to life through clean code, thoughtful design, and efficient func
       </section>
 
       <footer className="site-footer">
-        <a href="#home" className="footer-brand"><span className="brand-mark">N<span>.</span></span><span>NADA FATHIMA</span></a>
-        <p>Designed &amp; built with care.</p>
+        <a href="#home" className="footer-brand"><span>NADA FATHIMA</span></a>
         <span className="footer-year">© 2026 NADA FATHIMA</span>
       </footer>
     </main>

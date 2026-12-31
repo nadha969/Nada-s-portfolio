@@ -202,32 +202,31 @@ export default function PortfolioMotion() {
 
     gsap.utils.toArray<HTMLElement>(".skill-group").forEach((group) => {
       const chips = group.querySelectorAll<HTMLElement>(".skill-chip");
-
-      gsap.from(group, {
-        autoAlpha: 0,
-        x: -16,
-        duration: 0.55,
-        ease: "power2.out",
-        scrollTrigger: {
-          trigger: group,
-          start: "top 90%",
-          once: true,
-        },
-      });
-
-      gsap.from(chips, {
-        autoAlpha: 0,
-        y: 12,
-        scale: 0.94,
-        duration: 0.45,
-        stagger: 0.055,
-        ease: "back.out(1.4)",
+      const reveal = gsap.timeline({
         scrollTrigger: {
           trigger: group,
           start: "top 88%",
           once: true,
         },
       });
+
+      reveal
+        .from(group, {
+          autoAlpha: 0,
+          clipPath: "inset(0 0 100% 0)",
+          duration: 0.55,
+          ease: "power3.out",
+        })
+        .from(chips, {
+          autoAlpha: 0,
+          y: 10,
+          scale: 0.88,
+          rotateX: -24,
+          transformOrigin: "center bottom",
+          duration: 0.42,
+          stagger: 0.045,
+          ease: "back.out(1.5)",
+        }, "-=0.22");
     });
 
     gsap.from(".project-card", {
